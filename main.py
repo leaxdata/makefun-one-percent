@@ -5,8 +5,8 @@ from pathlib import Path
 OUTPUT_PATH = Path("/output/entry.txt")
 EXPECTED_LENGTH = 93
 
-# A specific will, not a charger cliche: the tabs are the punchline,
-# and the punchline lands on the final word.
+# A specific will, not a charger cliche: the 1% anchor opens it, the
+# tabs carry it, and the punchline lands on the final word.
 last_line = " ".join(
     [
         "At 1%, my last request: close the 47 tabs gently;",
